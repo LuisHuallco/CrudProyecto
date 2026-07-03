@@ -1,0 +1,76 @@
+<div class="card">
+
+    <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
+
+        <h3 class="mb-0">
+
+            Listado de Inscripciones
+
+        </h3>
+
+        <button
+            class="btn btn-success"
+            routerLink="/inscripciones/nueva">
+
+            Nueva Inscripción
+
+        </button>
+
+    </div>
+
+    <div class="card-body">
+
+        <table class="table table-bordered table-hover">
+
+            <thead class="table-dark">
+
+                <tr>
+
+                    <th>Conferencia</th>
+                    <th>Asistente</th>
+                    <th>Fecha de Registro</th>
+                    <th width="180">Acciones</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr *ngFor="let inscripcion of inscripciones">
+
+                    <td>{{ inscripcion.conferencia }}</td>
+
+                    <td>{{ inscripcion.asistente }}</td>
+
+                    <td>{{ inscripcion.fecha_registro | date:'dd/MM/yyyy HH:mm' }}</td>
+
+                    <td>
+
+                        <a
+                            class="btn btn-warning btn-sm me-2"
+                            [routerLink]="['/inscripciones/editar', inscripcion.inscripcion_id]">
+
+                            Editar
+
+                        </a>
+
+                        <button
+                            class="btn btn-danger btn-sm"
+                            (click)="eliminar(inscripcion.inscripcion_id!)">
+
+                            Eliminar
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>

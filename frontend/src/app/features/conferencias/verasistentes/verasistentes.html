@@ -1,0 +1,51 @@
+<div class="card">
+
+    <div class="card-header bg-info text-white">
+
+        <h3>Asistentes registrados</h3>
+
+    </div>
+
+    <div class="card-body">
+
+        <table class="table table-bordered table-hover">
+
+            <thead class="table-dark">
+
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Correo</th>
+                    <th>Teléfono</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr *ngFor="let asistente of asistentes">
+
+                    <td>{{ asistente.asistente_id }}</td>
+                    <td>{{ asistente.nombre }}</td>
+                    <td>{{ asistente.apellido }}</td>
+                    <td>{{ asistente.correo }}</td>
+                    <td>{{ asistente.telefono }}</td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <a
+            routerLink="/conferencias"
+            class="btn btn-secondary">
+
+            Regresar
+
+        </a>
+
+    </div>
+
+</div>

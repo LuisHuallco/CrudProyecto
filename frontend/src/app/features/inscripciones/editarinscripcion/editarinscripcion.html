@@ -1,0 +1,69 @@
+<div class="card">
+
+    <div class="card-header bg-warning">
+
+        <h3>Editar Inscripción</h3>
+
+    </div>
+
+    <div class="card-body">
+
+        <div class="mb-3">
+
+            <label>Conferencia</label>
+
+            <select
+                class="form-select"
+                [(ngModel)]="inscripcion.conferencia_id">
+
+                <option
+                    *ngFor="let conferencia of conferencias"
+                    [ngValue]="conferencia.conferencia_id">
+
+                    {{ conferencia.nombre }}
+
+                </option>
+
+            </select>
+
+        </div>
+
+        <div class="mb-3">
+
+            <label>Asistente</label>
+
+            <select
+                class="form-select"
+                [(ngModel)]="inscripcion.asistente_id">
+
+                <option
+                    *ngFor="let asistente of asistentes"
+                    [ngValue]="asistente.asistente_id">
+
+                    {{ asistente.nombre }} {{ asistente.apellido }}
+
+                </option>
+
+            </select>
+
+        </div>
+
+        <button
+            class="btn btn-warning me-2"
+            (click)="actualizar()">
+
+            Actualizar
+
+        </button>
+
+        <button
+            class="btn btn-secondary"
+            (click)="cancelar()">
+
+            Cancelar
+
+        </button>
+
+    </div>
+
+</div>

@@ -1,0 +1,59 @@
+<div class="card mt-3">
+
+    <div class="card-header bg-warning">
+        <h3>Editar Conferencia</h3>
+    </div>
+
+    <div class="card-body">
+
+        <div class="mb-3">
+            <label>Nombre</label>
+            <input
+                type="text"
+                class="form-control"
+                [(ngModel)]="conferencia.nombre">
+        </div>
+
+        <div class="mb-3">
+            <label>Fecha</label>
+            <input
+                type="date"
+                class="form-control"
+                [(ngModel)]="conferencia.fecha">
+        </div>
+
+        <div class="mb-3">
+            <label>Ubicación</label>
+            <input
+                type="text"
+                class="form-control"
+                [(ngModel)]="conferencia.ubicacion">
+        </div>
+
+        <div class="mb-3">
+            <label>Descripción</label>
+            <textarea
+                class="form-control"
+                [(ngModel)]="conferencia.descripcion">
+            </textarea>
+        </div>
+
+        <div class="d-flex gap-2">
+
+            <button
+                class="btn btn-warning"
+                (click)="actualizar()">
+                Actualizar
+            </button>
+
+            <button
+                class="btn btn-secondary"
+                (click)="cancelar()">
+                Cancelar
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
